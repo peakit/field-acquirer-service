@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: field-acquirer-service
+
+server:
+  port: 8084
+
+# Source Abstraction Layer Service Configuration
+source:
+  abstraction:
+    service:
+      url: http://localhost:8083
+      api:
+        base-path: /resolve/fields
+
+# Logging
+logging:
+  level:
+    root: INFO
+    com.forms.field.acquirer: DEBUG
